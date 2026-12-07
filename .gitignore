@@ -1,0 +1,14 @@
+# Local Supabase configuration
+config.local.js
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and local environment files
+*.log
+.env
+.env.*
+!.env.example
