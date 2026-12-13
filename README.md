@@ -35,7 +35,7 @@ Planner_Productivity_Analyser/
 ├── style.css
 ├── app.js
 ├── config.example.js
-├── config.local.js       # Create locally; ignored by Git
+├── config.local.js    
 ├── terms.html
 ├── privacy.html
 ├── supabase-schema.sql
