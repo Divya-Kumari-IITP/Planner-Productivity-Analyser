@@ -49,25 +49,6 @@ Planner_Productivity_Analyser/
 └── README.md
 ```
 
-## Run locally
-
-1. Open the project folder in Visual Studio Code.
-2. Install the Live Server extension.
-3. Open `config.local.js`. If it is not present (for example, after cloning the GitHub repository), copy `config.example.js` and rename the copy to `config.local.js`.
-4. Enter the Supabase Project URL and publishable key in `config.local.js`. Do not replace it with a secret or service-role key.
-5. Open the Supabase SQL Editor and run `supabase-schema.sql`.
-6. In Supabase Authentication settings, add the local Live Server URL to the allowed redirect URLs.
-7. Open `index.html` with Live Server.
-
-The website checks for `config.local.js` when it loads. The example file is only a template and does not contain working credentials.
-
-## Supabase key and GitHub security
-
-`config.local.js` is excluded by `.gitignore`, so the local project configuration is not added to the public GitHub repository. Before committing, check the staged files and confirm that `config.local.js` is not included.
-
-The Supabase publishable key is designed for browser use. Anyone who visits a deployed website can inspect it, so it cannot be made secret in a static website. Keep secret keys, service-role keys and database passwords out of all browser files and GitHub. Protect user records with correctly configured RLS policies and least-privilege database grants.
-
-For a public static deployment, the site still needs its client configuration file at runtime. A deployment process can create that file from repository secrets so the value is not stored in the source repository, but the publishable key will remain visible to website visitors.
 
 
 
